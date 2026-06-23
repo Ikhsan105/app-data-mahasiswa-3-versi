@@ -1,0 +1,45 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgres-mahasiswa
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: db_mahasiswa
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d db_mahasiswa"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend-go:
+    build: ./backend-go
+    container_name: backend-go-mahasiswa
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      DB_NAME: db_mahasiswa
+      SERVER_PORT: 8080
+    ports:
+      - "8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend-react:
+    build: ./frontend-react
+    container_name: frontend-react-mahasiswa
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend-go
+
+volumes:
+  postgres_data:

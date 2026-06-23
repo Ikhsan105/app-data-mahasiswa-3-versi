@@ -1,0 +1,230 @@
+basePath: /
+definitions:
+  models.MahasiswaRequest:
+    properties:
+      alamat:
+        type: string
+      id_jurusan:
+        type: integer
+      nama:
+        type: string
+      nim:
+        type: string
+      tgl_lahir:
+        type: string
+      umur:
+        type: integer
+    type: object
+host: localhost:8080
+info:
+  contact:
+    email: developer@example.com
+    name: Developer
+  description: Dokumentasi REST API untuk aplikasi pengelolaan data mahasiswa dan
+    jurusan.
+  termsOfService: http://swagger.io/terms/
+  title: Technical Test Mahasiswa API
+  version: "1.0"
+paths:
+  /api/jurusan:
+    get:
+      consumes:
+      - application/json
+      description: Mengambil seluruh data jurusan dari database
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties: true
+            type: object
+      summary: Menampilkan semua data jurusan
+      tags:
+      - Jurusan
+  /api/mahasiswa:
+    get:
+      consumes:
+      - application/json
+      description: Mengambil seluruh data mahasiswa beserta jurusan dari database
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties: true
+            type: object
+      summary: Menampilkan semua data mahasiswa
+      tags:
+      - Mahasiswa
+    post:
+      consumes:
+      - application/json
+      description: Menambahkan data mahasiswa baru ke database
+      parameters:
+      - description: Data Mahasiswa
+        in: body
+        name: mahasiswa
+        required: true
+        schema:
+          $ref: '#/definitions/models.MahasiswaRequest'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties: true
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties: true
+            type: object
+      summary: Menambahkan data mahasiswa
+      tags:
+      - Mahasiswa
+  /api/mahasiswa/{id}:
+    delete:
+      consumes:
+      - application/json
+      description: Menghapus data mahasiswa berdasarkan ID
+      parameters:
+      - description: ID Mahasiswa
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties: true
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties: true
+            type: object
+      summary: Menghapus data mahasiswa
+      tags:
+      - Mahasiswa
+    get:
+      consumes:
+      - application/json
+      description: Mengambil detail mahasiswa berdasarkan ID
+      parameters:
+      - description: ID Mahasiswa
+        in: path
+        name: id
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties: true
+            type: object
+      summary: Menampilkan detail mahasiswa
+      tags:
+      - Mahasiswa
+    put:
+      consumes:
+      - application/json
+      description: Mengubah data mahasiswa berdasarkan ID
+      parameters:
+      - description: ID Mahasiswa
+        in: path
+        name: id
+        required: true
+        type: integer
+      - description: Data Mahasiswa
+        in: body
+        name: mahasiswa
+        required: true
+        schema:
+          $ref: '#/definitions/models.MahasiswaRequest'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "400":
+          description: Bad Request
+          schema:
+            additionalProperties: true
+            type: object
+        "404":
+          description: Not Found
+          schema:
+            additionalProperties: true
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties: true
+            type: object
+      summary: Mengubah data mahasiswa
+      tags:
+      - Mahasiswa
+  /api/mahasiswa/search:
+    get:
+      consumes:
+      - application/json
+      description: Mencari mahasiswa berdasarkan nama atau NIM
+      parameters:
+      - description: Keyword pencarian
+        in: query
+        name: keyword
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties: true
+            type: object
+        "500":
+          description: Internal Server Error
+          schema:
+            additionalProperties: true
+            type: object
+      summary: Mencari data mahasiswa
+      tags:
+      - Mahasiswa
+swagger: "2.0"

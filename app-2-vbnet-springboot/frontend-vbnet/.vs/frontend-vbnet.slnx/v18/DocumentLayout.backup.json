@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|c:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|solutionrelative:frontend-vbnet\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|c:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|solutionrelative:frontend-vbnet\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|c:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\frontend-vbnet.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|solutionrelative:frontend-vbnet\\frontend-vbnet.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|c:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\apiservice.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|solutionrelative:frontend-vbnet\\apiservice.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|c:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\models.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|solutionrelative:frontend-vbnet\\models.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|c:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FF5AD3E8-BE21-0A5A-8E8A-40BFD81600F3}|frontend-vbnet\\frontend-vbnet.vbproj|solutionrelative:frontend-vbnet\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "frontend-vbnet\\Form1.Designer.vb",
+              "ToolTip": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\Form1.Designer.vb",
+              "RelativeToolTip": "frontend-vbnet\\Form1.Designer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-27T10:37:03.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiService.vb",
+              "DocumentMoniker": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\ApiService.vb",
+              "RelativeDocumentMoniker": "frontend-vbnet\\ApiService.vb",
+              "ToolTip": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\ApiService.vb",
+              "RelativeToolTip": "frontend-vbnet\\ApiService.vb",
+              "ViewState": "AgIAADsAAAAAAAAAAAA8wFAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-27T10:41:01.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Models.vb",
+              "DocumentMoniker": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\Models.vb",
+              "RelativeDocumentMoniker": "frontend-vbnet\\Models.vb",
+              "ToolTip": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\Models.vb",
+              "RelativeToolTip": "frontend-vbnet\\Models.vb",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwBsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-27T10:39:10.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\Form1.vb",
+              "RelativeDocumentMoniker": "frontend-vbnet\\Form1.vb",
+              "ToolTip": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\Form1.vb",
+              "RelativeToolTip": "frontend-vbnet\\Form1.vb",
+              "ViewState": "AgIAAJEBAAAAAAAAAAAIwKsBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-27T10:02:27.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frontend-vbnet.vbproj",
+              "DocumentMoniker": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\frontend-vbnet.vbproj",
+              "RelativeDocumentMoniker": "frontend-vbnet\\frontend-vbnet.vbproj",
+              "ToolTip": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\frontend-vbnet.vbproj",
+              "RelativeToolTip": "frontend-vbnet\\frontend-vbnet.vbproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-05-27T09:59:29.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\Form1.vb",
+              "RelativeDocumentMoniker": "frontend-vbnet\\Form1.vb",
+              "ToolTip": "C:\\technical-test\\app-2-vbnet-springboot\\frontend-vbnet\\frontend-vbnet\\Form1.vb [Design]",
+              "RelativeToolTip": "frontend-vbnet\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-27T09:50:02.381Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
